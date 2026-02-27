@@ -1,6 +1,6 @@
 {
   "version": "1.0.2",
   "notes": "• تحسين دقة مواقيت الصلاة\n• إصلاح خطأ في التاريخ الهجري\n• تحسينات في الأداء",
-  "force": true,
+  "force": false,
   "url": "https://rattil-web.vercel.app/update.html"
 }
